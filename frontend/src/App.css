@@ -1,0 +1,211 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0a0a0a;
+  color: #00ff00;
+  font-family: 'Courier New', monospace;
+  overflow-x: hidden;
+  position: relative;
+}
+
+#matrix-canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  opacity: 0.7;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+  position: relative;
+  z-index: 1;
+  background: rgba(0, 0, 0, 0.75);
+  border-radius: 10px;
+  backdrop-filter: blur(3px);
+  box-shadow: 0 0 30px rgba(0, 255, 0, 0.15);
+}
+
+.banner {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.ascii {
+  font-size: 10px;
+  color: #00ff00;
+  overflow-x: auto;
+  white-space: pre;
+  text-shadow: 0 0 5px #00ff00;
+}
+
+.card {
+  background: rgba(17, 17, 17, 0.9);
+  border: 1px solid #00ff00;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 0 15px rgba(0, 255, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: 0 0 20px rgba(0, 255, 0, 0.2);
+  border-color: #33ff33;
+}
+
+.card h2 {
+  margin-bottom: 20px;
+  color: #00ff00;
+  text-shadow: 0 0 5px #00ff00;
+  animation: glow 2s ease-in-out infinite;
+}
+
+@keyframes glow {
+  0% { text-shadow: 0 0 2px #00ff00; }
+  50% { text-shadow: 0 0 10px #00ff00; }
+  100% { text-shadow: 0 0 2px #00ff00; }
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  background: rgba(26, 26, 26, 0.9);
+  border: 1px solid #00ff00;
+  color: #00ff00;
+  font-family: monospace;
+  font-size: 14px;
+  border-radius: 4px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #00ff00;
+  box-shadow: 0 0 10px rgba(0, 255, 0, 0.3);
+  background: rgba(0, 0, 0, 0.9);
+}
+
+button {
+  background: #00ff00;
+  color: #000;
+  border: none;
+  padding: 10px 20px;
+  font-family: monospace;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+  border-radius: 4px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+button:hover {
+  background: #00cc00;
+  box-shadow: 0 0 15px rgba(0, 255, 0, 0.5);
+  transform: scale(1.02);
+}
+
+button:disabled {
+  background: #333;
+  cursor: not-allowed;
+  box-shadow: none;
+  transform: none;
+}
+
+.button-group {
+  display: flex;
+  gap: 10px;
+}
+
+.result {
+  background: rgba(0, 0, 0, 0.95);
+  padding: 15px;
+  margin-top: 15px;
+  border-left: 3px solid #00ff00;
+  overflow-x: auto;
+  font-size: 12px;
+  white-space: pre;
+  font-family: 'Courier New', monospace;
+  color: #00ff00;
+  border-radius: 8px;
+  text-shadow: 0 0 2px #00ff00;
+  line-height: 1.4;
+}
+
+.error {
+  background: rgba(26, 0, 0, 0.95);
+  padding: 10px;
+  margin-top: 15px;
+  border-left: 3px solid #ff0000;
+  color: #ff6666;
+  font-size: 12px;
+  border-radius: 4px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #00ff00;
+}
+
+.header h1 {
+  font-size: 1.5rem;
+  text-shadow: 0 0 10px #00ff00;
+}
+
+.logout {
+  background: #ff0000;
+  color: #fff;
+}
+
+.logout:hover {
+  background: #cc0000;
+}
+
+.tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.tabs button {
+  background: rgba(26, 26, 26, 0.9);
+  color: #00ff00;
+  border: 1px solid #00ff00;
+}
+
+.tabs button.active {
+  background: #00ff00;
+  color: #000;
+  box-shadow: 0 0 15px rgba(0, 255, 0, 0.5);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #00ff00;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #00cc00;
+}
